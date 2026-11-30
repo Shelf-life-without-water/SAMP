@@ -1,0 +1,33 @@
+{
+  "seed": 7,
+  "frames": 512,
+  "mean": -6.6268077,
+  "std": 5.358466,
+  "roll": true,
+  "batch": 4,
+  "global_batch": 16,
+  "classes": 50,
+  "metric": "accuracy",
+  "loss": "ce",
+  "peak_lr": 3.125e-05,
+  "min_lr": 1e-06,
+  "weight_decay": 0.01,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "layer_decay": 0.75,
+  "time_mask": 96,
+  "freq_mask": 24,
+  "head_std": 2.5e-05,
+  "readout": "mean",
+  "mix_alpha": 0.8,
+  "mix_prob": 0.0,
+  "positive_mass": false,
+  "precision": "fp16",
+  "clip_grad": 1.0,
+  "save_every": 1000,
+  "epochs": 60,
+  "warmup_epochs": 5,
+  "token_mask": 0.2
+}

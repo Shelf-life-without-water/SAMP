@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "frames": 1024,
+  "mean": -4.268,
+  "std": 4.569,
+  "roll": true,
+  "batch": 12,
+  "global_batch": 48,
+  "classes": 527,
+  "metric": "map",
+  "loss": "bce",
+  "updates": 40000,
+  "warmup": 4000,
+  "peak_lr": 5e-05,
+  "min_lr": 1e-06,
+  "weight_decay": 0.05,
+  "betas": [
+    0.9,
+    0.95
+  ],
+  "layer_decay": 0.65,
+  "head_std": 0.02,
+  "readout": "cls",
+  "mix_alpha": 0.8,
+  "mix_prob": 0.9,
+  "positive_mass": true,
+  "precision": "fp16",
+  "clip_grad": 1.0,
+  "save_every": 1000,
+  "batch_mix": true,
+  "specaugment_ratio": 0.2
+}

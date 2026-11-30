@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "frames": 1024,
+  "mean": -4.2677393,
+  "std": 4.5689974,
+  "roll": true,
+  "augmentation": true,
+  "batch": 32,
+  "global_batch": 512,
+  "encoder_lr": 1e-05,
+  "new_lr": 0.0001,
+  "encoder_floor": 1e-06,
+  "new_floor": 1e-05,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "weight_decay": 0.05,
+  "precision": "bf16",
+  "clip_grad": 1.0,
+  "initial_updates": 7548,
+  "updates": 18870,
+  "warmup_fraction": 0.05,
+  "patch_warmup": 0.05,
+  "spectral_weight": null,
+  "calibration_batches": 32,
+  "calibration_ratio": 0.05,
+  "save_every": 1000
+}

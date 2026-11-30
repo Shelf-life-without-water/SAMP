@@ -1,0 +1,7 @@
+The AudioMosaic backbone is adapted from HanxunH/AudioMosaic, revision 67a86a8900ce00fb653f1c22f771a9688ec9de33. See AudioMosaic-LICENSE.txt.
+
+The BEATs encoder is adapted from microsoft/unilm/beats. Copyright (c) 2022 Microsoft. The upstream source credits fairseq. See BEATs-LICENSE.txt.
+
+Public baseline checkpoint repositories and revisions are listed in maple/assets.py.
+
+The five baseline layer series and their pooled readouts in figures/layer_probes/baseline_panel.png are reproduced from Figure 3 of Huang et al., AudioMosaic (2026), as credited in the MAPLE manuscript. The MAPLE series in figures/layer_probes/maple.csv contains the authors' measurements.
