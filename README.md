@@ -1,4 +1,4 @@
-# MAPLE
+# SAMP
 
 Learning Audio Representations through Shared Region Alignment and Masked Latent Prediction.
 
